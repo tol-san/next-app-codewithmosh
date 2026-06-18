@@ -12,7 +12,7 @@ export default function Navbar() {
             <Link className="mr-5" href="/users">Users</Link>
             {status === "authenticated" && <div>
                 {session.user!.name}
-                <button className="ml-5" onClick={() => signOut({redirectTo: "/"})}>Sign Out</button>
+                <button className="ml-5 cursor-pointer" onClick={() => signOut({redirectTo: "/"})}>Sign Out</button>
             </div>}
             {status === "unauthenticated" &&<Link className="mr-5" href="/api/auth/signin">Login</Link>}
         </nav>
